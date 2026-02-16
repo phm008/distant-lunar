@@ -24,7 +24,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
     const [isLoading, setIsLoading] = useState(true);
     const [loadingStep, setLoadingStep] = useState('Initializing...');
     const [transcript, setTranscript] = useState('');
-    const [showReport, setShowReport] = useState(false);
+    const [isReportOpen, setIsReportOpen] = useState(false);
 
     // Premium States
     const [replyTo, setReplyTo] = useState<string | null>(null);
@@ -180,7 +180,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
             <div className="h-14 bg-[#0f0f0f] border-b border-white/10 flex items-center px-4 justify-between sticky top-0 z-50">
                 <div className="flex items-center gap-4">
                     <button onClick={onBack} className="p-2 hover:bg-white/10 rounded-full">
-                        ‚Üê Back
+                        ??Back
                     </button>
                     <span className="font-bold tracking-tighter">YouTube <sup className="font-normal text-xs text-slate-400">Simulation</sup></span>
                 </div>
@@ -204,7 +204,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                     <h1 className="text-xl font-semibold">Simulated Video Title</h1>
                     <div className="flex items-center gap-4 text-sm text-slate-400">
                         <span>1.2M views</span>
-                        <span>‚Ä¢</span>
+                        <span>|</span>
                         <span>10 hours ago</span>
                     </div>
                 </div>
@@ -238,8 +238,8 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                                         </div>
                                         <p className="text-sm text-white/80 leading-relaxed">{comment.text}</p>
                                         <div className="flex items-center gap-4 mt-2 text-xs text-slate-400">
-                                            <button className="hover:text-white">üëç {comment.likes}</button>
-                                            <button className="hover:text-white">üëé</button>
+                                            <button className="hover:text-white">?ëç {comment.likes}</button>
+                                            <button className="hover:text-white">?ëé</button>
                                             <button
                                                 onClick={() => setReplyTo(replyTo === comment.id ? null : comment.id)}
                                                 className="hover:text-white font-medium"
@@ -251,7 +251,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                                         {/* Reply Input Area */}
                                         {replyTo === comment.id && (
                                             <div className="mt-4 flex gap-3 animate-fade-in">
-                                                <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-sm">üë§</div>
+                                                <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-sm">?ë§</div>
                                                 <div className="flex-grow">
                                                     <input
                                                         type="text"
@@ -299,10 +299,10 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                         {comments.length > 0 && (
                             <div className="pt-4 border-t border-white/10 mt-6">
                                 <button
-                                    onClick={() => setShowReport(true)}
+                                    onClick={() => setIsReportOpen(true)}
                                     className="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg font-bold hover:from-purple-500 hover:to-blue-500 transition-all shadow-lg shadow-purple-900/20"
                                 >
-                                    View AI Analysis Report üìä
+                                    View AI Analysis Report ?ìä
                                 </button>
                             </div>
                         )}
@@ -310,9 +310,9 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                 </div>
             </div>
 
-            {showReport && (
+            {isReportOpen && (
                 <ReportView
-                    onClose={() => setShowReport(false)}
+                    onClose={() => setIsReportOpen(false)}
                     data={{
                         sentiment: "Overall positive but critics are highlighting pacing issues in the second half.",
                         key_themes: ["Pacing", "Production Quality", "Authenticity", "Engagement"],
@@ -327,3 +327,4 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
         </div>
     );
 }
+
