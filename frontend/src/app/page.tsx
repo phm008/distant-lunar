@@ -1,4 +1,4 @@
-'use client';
+ï»¿'use client';
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
@@ -62,13 +62,13 @@ export default function Home() {
 
   const heroCopy =
     lang === 'ko'
-      ? '³» ¿µ»ó¿¡ ´ëÇØ Æò°¡ÇÏ´Â ´Ù¾çÇÑ Æä¸£¼Ò³ªÀÇ ´ñ±ÛµéÀ» ½Ã¹Ä·¹ÀÌ¼ÇÇÏ¼¼¿ä.'
+      ? 'ë‚´ ì˜ìƒì— ëŒ€í•´ í‰ê°€í•˜ëŠ” ë‹¤ì–‘í•œ í˜ë¥´ì†Œë‚˜ì˜ ëŒ“ê¸€ë“¤ì„ ì‹œë®¬ë ˆì´ì…˜í•˜ì„¸ìš”.'
       : 'Simulate how diverse personas evaluate your video before it goes live.';
 
-  const carouselHint = lang === 'ko' ? 'ÁÂ¿ì·Î ³Ñ°Ü ±â´ÉÀ» È®ÀÎÇÏ¼¼¿ä' : 'Swipe sideways to explore features';
-  const previewLabel = lang === 'ko' ? '¼­ºñ½º ±â´É ÇÁ¸®ºä' : 'Service Feature Preview';
-  const runLabel = lang === 'ko' ? '½Ã¹Ä·¹ÀÌ¼Ç ½ÇÇà' : 'Run Your Simulation';
-  const generateLabel = lang === 'ko' ? '´ñ±Û ½Ã¹Ä·¹ÀÌ¼Ç ½ÃÀÛ' : 'Run Comment Simulation';
+  const carouselHint = lang === 'ko' ? 'ì¢Œìš°ë¡œ ë„˜ê²¨ ê¸°ëŠ¥ì„ í™•ì¸í•˜ì„¸ìš”' : 'Swipe sideways to explore features';
+  const previewLabel = lang === 'ko' ? 'ì„œë¹„ìŠ¤ ê¸°ëŠ¥ í”„ë¦¬ë·°' : 'Service Feature Preview';
+  const runLabel = lang === 'ko' ? 'ì‹œë®¬ë ˆì´ì…˜ ì‹¤í–‰' : 'Run Your Simulation';
+  const generateLabel = lang === 'ko' ? 'ëŒ“ê¸€ ì‹œë®¬ë ˆì´ì…˜ ì‹œì‘' : 'Run Comment Simulation';
 
   return (
     <main className="min-h-screen overflow-x-hidden text-[#f8f5ef] selection:bg-[#e8ff54] selection:text-[#171717]">
@@ -175,3 +175,4 @@ export default function Home() {
     </main>
   );
 }
+

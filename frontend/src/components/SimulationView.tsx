@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+Ôªøimport { useState, useEffect } from 'react';
 import { Persona } from '@/data/personas';
 import { motion, AnimatePresence } from 'framer-motion';
 import ReportView from './ReportView';
@@ -238,8 +238,8 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                                         </div>
                                         <p className="text-sm text-white/80 leading-relaxed">{comment.text}</p>
                                         <div className="flex items-center gap-4 mt-2 text-xs text-slate-400">
-                                            <button className="hover:text-white">?ëç {comment.likes}</button>
-                                            <button className="hover:text-white">?ëé</button>
+                                            <button className="hover:text-white">?Î™ü {comment.likes}</button>
+                                            <button className="hover:text-white">?Î™†</button>
                                             <button
                                                 onClick={() => setReplyTo(replyTo === comment.id ? null : comment.id)}
                                                 className="hover:text-white font-medium"
@@ -251,7 +251,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                                         {/* Reply Input Area */}
                                         {replyTo === comment.id && (
                                             <div className="mt-4 flex gap-3 animate-fade-in">
-                                                <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-sm">?ë§</div>
+                                                <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-sm">?Î´Ä</div>
                                                 <div className="flex-grow">
                                                     <input
                                                         type="text"
@@ -302,7 +302,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
                                     onClick={() => setIsReportOpen(true)}
                                     className="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg font-bold hover:from-purple-500 hover:to-blue-500 transition-all shadow-lg shadow-purple-900/20"
                                 >
-                                    View AI Analysis Report ?ìä
+                                    View AI Analysis Report ?Î±§
                                 </button>
                             </div>
                         )}
@@ -327,4 +327,5 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
         </div>
     );
 }
+
 
