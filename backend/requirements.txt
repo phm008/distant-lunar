@@ -1,0 +1,5 @@
+fastapi==0.129.0
+uvicorn
+python-multipart
+youtube-transcript-api
+openai
