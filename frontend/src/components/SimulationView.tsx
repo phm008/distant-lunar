@@ -24,6 +24,7 @@ export default function SimulationView({ videoUrl, selectedPersonas, tier, onBac
     const [isLoading, setIsLoading] = useState(true);
     const [loadingStep, setLoadingStep] = useState('Initializing...');
     const [transcript, setTranscript] = useState('');
+    const [showReport, setShowReport] = useState(false);
 
     // Premium States
     const [replyTo, setReplyTo] = useState<string | null>(null);
